@@ -1,0 +1,4 @@
+Vitamin C Serum,Garnier,200,1000,France
+Skin Cleanser,Cetaphil,400,280,Switzerland
+Sunscreen,Aqualogica,200,700,India
+Conditioner,Pantene,200,1250,Nepal
